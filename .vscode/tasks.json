@@ -1,0 +1,18 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Run AppleScript",
+            "type": "shell",
+            "command": "osascript ${file}",
+            "group": { "kind": "test", "isDefault": true },
+            "presentation": { "reveal": "always", "panel": "dedicated" }
+        },
+        {
+            "label": "Build .scpt",
+            "type": "shell",
+            "command": "osacompile -o build/${fileBasenameNoExtension}.scpt ${file}",
+            "group": { "kind": "build", "isDefault": true }
+        }
+    ]
+}

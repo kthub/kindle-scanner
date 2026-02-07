@@ -1,0 +1,18 @@
+{
+    // Pythonファイルに限定した設定
+    "[python]": {
+        // 保存時に自動でフォーマットを実行
+        "editor.formatOnSave": true,
+        // PythonのデフォルトフォーマッタとしてRuffを指定
+        "editor.defaultFormatter": "charliermarsh.ruff"
+    },
+    // 保存時のアクションを設定
+    "editor.codeActionsOnSave": {
+        // Ruffによる自動修正可能な問題をすべて修正（Lint機能）
+        "source.fixAll.ruff": "explicit",
+        // Ruffによるインポートの整理
+        "source.organizeImports.ruff": "explicit"
+    },
+    // Ruffの設定ファイルの優先順位（pyproject.tomlなどを優先）
+    "ruff.configurationPreference": "filesystemFirst"
+}

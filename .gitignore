@@ -1,0 +1,13 @@
+.venv/
+
+build/
+*.scpt
+
+.DS_Store
+work/
+
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+
+.env
